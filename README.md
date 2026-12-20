@@ -74,6 +74,7 @@ A collection of research papers on efficient training of DNNs. If you find some 
 -  [**2014 | INTERSPEECH**] 1-Bit Stochastic Gradient Descent and its Application to Data-Parallel Distributed Training of Speech DNNs [[paper](https://isca-speech.org/archive/archive_papers/interspeech_2014/i14_1058.pdf)]
  
 ### **Pruning**
+-  [**2026 | ICASSP**] Enhancing Layer Attention Efficiency Through Pruning Redundant Retrievals [[paper](https://arxiv.org/abs/2503.06473)]
 -  [**2021 | IEEE Access**] Roulette: A Pruning Framework to Train a Sparse Neural Network From Scratch [[paper](https://ieeexplore.ieee.org/document/9374983)]
 -  [**2021 | CVPR**] The Lottery Tickets Hypothesis for Supervised and Self-supervised Pre-training in Computer Vision Models [[paper](https://arxiv.org/abs/2012.06908)] [[code](-)]
 -  [**2021 | ICLR**] Progressive Skeletonization: Trimming more fat from a network at initialization
